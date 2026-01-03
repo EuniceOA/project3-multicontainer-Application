@@ -15,18 +15,18 @@ Backend (Flask API)
 	•	Network: Custom Docker bridge network jokernet
 Project Structure
 project3-multicontainer/
-├── backend/
-│   ├── app.py
-│   ├── Dockerfile
-│   └── requirements.txt
-├── frontend/
-│   ├── app.py
-│   ├── Dockerfile
-│   ├── requirements.txt
-│   └── templates/
-│       └── index.html
-├── docker-compose.yml
-└── README.md
+backend/
+│  app.py
+│   Dockerfile
+│   requirements.txt
+frontend/
+│    app.py
+│   Dockerfile
+│    requirements.txt
+│    templates/
+│       index.html
+|docker-compose.yml
+README.md
 
 How to Run the Application
 Build and start containers
