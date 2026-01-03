@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    container_name: jokes-backend
+    networks:
+      - jokernet
+
+  frontend:
+    build: ./frontend
+    container_name: jokes-frontend
+    environment:
+      BACKEND_URL: http://backend:5000
+    ports:
+      - "8080:8080"
+    depends_on:
+      - backend
+    networks:
+      - jokernet
+
+networks:
+  jokernet:
+    driver: bridge
